@@ -1,0 +1,466 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   CONTENEDOR
+========================================= */
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.encabezado {
+    background: linear-gradient(135deg, #090a0a, #09090a);
+    color: white;
+    padding: 70px 0;
+    text-align: center;
+}
+
+.etiqueta {
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.encabezado h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   INTRODUCCIÓN
+========================================= */
+
+.introduccion {
+    background-color: white;
+    margin-top: 40px;
+    padding: 35px;
+    border-radius: 15px;
+    display: flex;
+    gap: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.numero-seccion {
+    color: #090d0f;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.introduccion h2,
+.conclusion h2,
+.conceptos h2 {
+    color: #0a0d0f;
+    margin-bottom: 15px;
+}
+
+.introduccion p {
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   TARJETAS DE EJERCICIOS
+========================================= */
+
+.tarjeta {
+    background-color: white;
+    margin-top: 30px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.titulo-ejercicio {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+}
+
+.numero {
+    background-color: #080c0f;
+    color: white;
+    min-width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.titulo-ejercicio h2 {
+    color: #12395c;
+    margin-bottom: 5px;
+}
+
+.titulo-ejercicio p {
+    color: #64748b;
+}
+
+
+/* =========================================
+   CONTENIDO DEL EJERCICIO
+========================================= */
+
+.contenido-ejercicio {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+}
+
+.explicacion h3,
+.datos h3,
+.problema h3 {
+    color: #12395c;
+    margin-bottom: 12px;
+}
+
+.explicacion p {
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   FÓRMULAS
+========================================= */
+
+.formula {
+    background-color: #eef4f9;
+    border-left: 4px solid #1d5d8f;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border-radius: 6px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+}
+
+.formula.principal {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   DATOS DE ENTRADA
+========================================= */
+
+.datos {
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.datos label,
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #334155;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 16px;
+    background-color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #1d5d8f;
+    box-shadow: 0 0 0 3px rgba(29, 93, 143, 0.12);
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #12395c;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #1d5d8f;
+    transform: translateY(-1px);
+}
+
+.boton-principal {
+    max-width: 300px;
+}
+
+
+/* =========================================
+   RESULTADOS
+========================================= */
+
+.resultado {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    border-left: 5px solid #1d5d8f;
+}
+
+.resultado h3 {
+    color: #12395c;
+    margin-bottom: 15px;
+}
+
+.resultado p {
+    margin-bottom: 10px;
+}
+
+.resultado .formula {
+    background-color: white;
+}
+
+
+/* =========================================
+   PROBLEMA EJERCICIO 3
+========================================= */
+
+.problema {
+    margin-bottom: 25px;
+}
+
+.problema p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   CAMPOS DEL EJERCICIO 3
+========================================= */
+
+.datos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.campo {
+    width: 100%;
+}
+
+
+/* =========================================
+   CONCEPTOS
+========================================= */
+
+.conceptos {
+    margin-top: 50px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.conceptos h2 {
+    margin-top: 10px;
+}
+
+.conceptos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.conceptos-grid article {
+    padding: 22px;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.conceptos-grid h3 {
+    color: #1d5d8f;
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   CONCLUSIÓN
+========================================= */
+
+.conclusion {
+    background-color: white;
+    margin: 30px 0 50px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.conclusion h2 {
+    margin-top: 10px;
+}
+
+.conclusion p {
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   PIE DE PÁGINA
+========================================= */
+
+footer {
+    background-color: #12395c;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+footer .pequeno {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+
+/* =========================================
+   DISEÑO PARA CELULAR
+========================================= */
+
+@media (max-width: 768px) {
+
+    .encabezado {
+        padding: 50px 20px;
+    }
+
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+    .descripcion {
+        font-size: 16px;
+    }
+
+    .introduccion {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .tarjeta {
+        padding: 25px;
+    }
+
+    .contenido-ejercicio {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .datos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .conceptos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-ejercicio {
+        gap: 12px;
+    }
+
+    .titulo-ejercicio h2 {
+        font-size: 21px;
+    }
+
+    .formula.principal {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =========================================
+   CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .encabezado h1 {
+        font-size: 26px;
+    }
+
+    .tarjeta,
+    .introduccion,
+    .conceptos,
+    .conclusion {
+        padding: 20px;
+    }
+
+    .numero {
+        min-width: 42px;
+        height: 42px;
+        font-size: 15px;
+    }
+
+    .titulo-ejercicio h2 {
+        font-size: 18px;
+    }
+
+}

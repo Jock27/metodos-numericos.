@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desafío Integrador | Cálculo I</title>
+
+    <!-- Archivo de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         ENCABEZADO
+    ========================== -->
+
+    <header class="encabezado">
+
+        <div class="contenedor">
+
+            <p class="etiqueta">
+                CÁLCULO I · DESAFÍO INTEGRADOR
+            </p>
+
+            <h1>
+                Análisis de Errores y
+                Aproximación Numérica
+            </h1>
+
+            <p class="descripcion">
+                Error absoluto · Error relativo porcentual ·
+                Series de Taylor · Propagación del error
+            </p>
+            <div class="integrantes">
+                <p><strong>integrantes</strong></p>
+                <p>
+                    
+                    -JOSE LUIS QUISPE CHINO <br>
+                </p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+
+    <main class="contenedor">
+
+
+        <!-- =========================
+             INTRODUCCIÓN
+        ========================== -->
+
+        <section class="introduccion">
+
+            <span class="numero-seccion">01</span>
+
+            <div>
+
+                <h2>
+                    Desafío Integrador
+                </h2>
+
+                <p>
+                    En este proyecto se desarrollan los tres ejercicios
+                    propuestos en el desafío de Cálculo I.
+                </p>
+
+                <p>
+                    Se aplican herramientas del cálculo diferencial y
+                    análisis numérico para calcular errores, realizar
+                    aproximaciones mediante series de Taylor y estudiar
+                    la propagación de incertidumbres.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             EJERCICIO 1
+        ========================== -->
+
+        <section class="tarjeta">
+
+            <div class="titulo-ejercicio">
+
+                <span class="numero">
+                    01
+                </span>
+
+                <div>
+
+                    <h2>
+                        Error absoluto, relativo y propagación
+                    </h2>
+
+                    <p>
+                        Análisis del error en la medición del lado
+                        de una placa cuadrada.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="contenido-ejercicio">
+
+                <div class="explicacion">
+
+                    <h3>
+                        Problema
+                    </h3>
+
+                    <p>
+                        Un ingeniero mide el lado de una placa cuadrada
+                        y obtiene un valor aproximado de
+                        <strong>12.4 cm</strong>, mientras que el valor
+                        de referencia es <strong>12.5 cm</strong>.
+                    </p>
+
+                    <h3>
+                        Fórmulas
+                    </h3>
+
+                    <div class="formula">
+                        E<sub>a</sub> = |x<sub>v</sub> − x<sub>a</sub>|
+                    </div>
+
+                    <div class="formula">
+                        E<sub>r</sub>(%) =
+                        E<sub>a</sub> / |x<sub>v</sub>| × 100
+                    </div>
+
+                    <div class="formula">
+                        ΔA ≈ |A'(x)| Δx
+                    </div>
+
+                </div>
+
+
+                <div class="datos">
+
+                    <h3>
+                        Datos de entrada
+                    </h3>
+
+                    <label for="xa">
+                        Valor aproximado x<sub>a</sub> (cm)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="xa"
+                        value="12.4"
+                        step="0.1"
+                    >
+
+
+                    <label for="xv">
+                        Valor de referencia x<sub>v</sub> (cm)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="xv"
+                        value="12.5"
+                        step="0.1"
+                    >
+
+
+                    <button
+                        type="button"
+                        onclick="ejercicio1()"
+                    >
+                        Resolver ejercicio 1
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="resultado1"
+                class="resultado"
+            >
+
+                <h3>
+                    Resultado
+                </h3>
+
+                <p>
+                    Presiona el botón para realizar los cálculos.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             EJERCICIO 2
+        ========================== -->
+
+        <section class="tarjeta">
+
+            <div class="titulo-ejercicio">
+
+                <span class="numero">
+                    02
+                </span>
+
+                <div>
+
+                    <h2>
+                        Taylor, error de aproximación y Lagrange
+                    </h2>
+
+                    <p>
+                        Aproximación de e<sup>x</sup> mediante
+                        polinomios de Taylor.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="contenido-ejercicio">
+
+                <div class="explicacion">
+
+                    <h3>
+                        Problema
+                    </h3>
+
+                    <p>
+                        Sea la función:
+                    </p>
+
+                    <div class="formula principal">
+                        f(x) = e<sup>x</sup>
+                    </div>
+
+                    <p>
+                        Se obtienen los polinomios de Taylor de
+                        grado 1 y grado 2 alrededor de
+                        <strong>a = 0</strong>.
+                    </p>
+
+                    <h3>
+                        Polinomios
+                    </h3>
+
+                    <div class="formula">
+                        P<sub>1</sub>(x) = 1 + x
+                    </div>
+
+                    <div class="formula">
+                        P<sub>2</sub>(x) =
+                        1 + x + x<sup>2</sup>/2
+                    </div>
+
+                </div>
+
+
+                <div class="datos">
+
+                    <h3>
+                        Datos de entrada
+                    </h3>
+
+                    <label for="valorX">
+                        Valor de x
+                    </label>
+
+                    <input
+                        type="number"
+                        id="valorX"
+                        value="0.3"
+                        step="0.1"
+                    >
+
+                    <button
+                        type="button"
+                        onclick="ejercicio2()"
+                    >
+                        Resolver ejercicio 2
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="resultado2"
+                class="resultado"
+            >
+
+                <h3>
+                    Resultado
+                </h3>
+
+                <p>
+                    Presiona el botón para realizar los cálculos.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             EJERCICIO 3
+        ========================== -->
+
+        <section class="tarjeta">
+
+            <div class="titulo-ejercicio">
+
+                <span class="numero">
+                    03
+                </span>
+
+                <div>
+
+                    <h2>
+                        Síntesis integradora
+                    </h2>
+
+                    <p>
+                        Cálculo de la aceleración de la gravedad
+                        mediante un péndulo simple.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="problema">
+
+                <h3>
+                    Fórmula principal
+                </h3>
+
+                <div class="formula principal">
+
+                    g =
+                    <span>
+                        4π<sup>2</sup>L
+                    </span>
+                    /
+                    <span>
+                        T<sup>2</sup>
+                    </span>
+
+                </div>
+
+                <p>
+                    Se analizarán el error absoluto, el error relativo,
+                    las derivadas parciales, la propagación del error
+                    y la aproximación mediante Taylor.
+                </p>
+
+            </div>
+
+
+            <div class="datos-grid">
+
+
+                <div class="campo">
+
+                    <label for="longitud">
+                        Longitud L (m)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="longitud"
+                        value="1.000"
+                        step="0.001"
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="errorLongitud">
+                        Incertidumbre ΔL (m)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="errorLongitud"
+                        value="0.002"
+                        step="0.001"
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="periodo">
+                        Período T (s)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="periodo"
+                        value="2.006"
+                        step="0.001"
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="errorPeriodo">
+                        Incertidumbre ΔT (s)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="errorPeriodo"
+                        value="0.004"
+                        step="0.001"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="boton-principal"
+                onclick="ejercicio3()"
+            >
+                Resolver ejercicio 3
+            </button>
+
+
+            <div
+                id="resultado3"
+                class="resultado"
+            >
+
+                <h3>
+                    Resultado
+                </h3>
+
+                <p>
+                    Presiona el botón para realizar los cálculos.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONCEPTOS
+        ========================== -->
+
+        <section class="conceptos">
+
+            <span class="numero-seccion">
+                02
+            </span>
+
+            <h2>
+                Conceptos utilizados
+            </h2>
+
+
+            <div class="conceptos-grid">
+
+                <article>
+
+                    <h3>
+                        Error absoluto
+                    </h3>
+
+                    <p>
+                        Representa la diferencia entre el valor verdadero
+                        y el valor aproximado.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>
+                        Error relativo
+                    </h3>
+
+                    <p>
+                        Compara el error absoluto con el valor verdadero
+                        y permite expresarlo como porcentaje.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>
+                        Series de Taylor
+                    </h3>
+
+                    <p>
+                        Permiten aproximar una función mediante
+                        un polinomio alrededor de un punto.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>
+                        Propagación del error
+                    </h3>
+
+                    <p>
+                        Permite estimar cómo las incertidumbres de
+                        las mediciones afectan al resultado.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONCLUSIÓN
+        ========================== -->
+
+        <section class="conclusion">
+
+            <span class="numero-seccion">
+                03
+            </span>
+
+            <h2>
+                Conclusión
+            </h2>
+
+            <p>
+                Los errores absoluto y relativo permiten cuantificar
+                la diferencia entre valores aproximados y valores
+                de referencia.
+            </p>
+
+            <p>
+                Las series de Taylor permiten obtener aproximaciones
+                polinómicas de funciones, mientras que el residuo de
+                Lagrange permite establecer una cota para el error
+                de truncamiento.
+            </p>
+
+            <p>
+                La propagación del error permite determinar cómo las
+                incertidumbres presentes en las mediciones influyen
+                en los resultados obtenidos mediante cálculos
+                matemáticos.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         PIE DE PÁGINA
+    ========================== -->
+
+    <footer>
+
+        <div class="contenedor">
+
+            <p>
+                Desafío Integrador · Cálculo I
+            </p>
+
+            <p class="pequeno">
+                Proyecto académico
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Archivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
